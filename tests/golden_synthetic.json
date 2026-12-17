@@ -1,0 +1,70 @@
+{
+ "method": "path-1.6 (2026-11-19)",
+ "switch_method": "switch-0.3 (2026-12-16)",
+ "n_events": 36,
+ "n_null": 144,
+ "detected": {
+  "path": 23,
+  "path_continuation": 6,
+  "any_sequence": 23,
+  "switching": 23,
+  "any_or_switching": 23
+ },
+ "switch_k": {
+  "1": 12,
+  "0": 11
+ },
+ "detected_ids": [
+  "sim00000",
+  "sim00001",
+  "sim00002",
+  "sim00003",
+  "sim00004",
+  "sim00005",
+  "sim00006",
+  "sim00007",
+  "sim00008",
+  "sim00009",
+  "sim00010",
+  "sim00011",
+  "sim00012",
+  "sim00013",
+  "sim00014",
+  "sim00015",
+  "sim00016",
+  "sim00017",
+  "sim00030",
+  "sim00031",
+  "sim00032",
+  "sim00033",
+  "sim00034"
+ ],
+ "randomized_rate": {
+  "path": 0.0,
+  "path_continuation": 0.0,
+  "any_sequence": 0.0,
+  "switching": 0.0,
+  "any_or_switching": 0.0
+ },
+ "move_gain_sum": 4119.833312,
+ "cont_move_gain_sum": 1259.17938,
+ "sw_gain_sum": {
+  "0": 4119.833312,
+  "1": 5093.487805,
+  "2": 3601.222905
+ },
+ "thresholds": [
+  54.435349,
+  57.520733,
+  86.632739,
+  103.871598,
+  "-inf",
+  "-inf",
+  "-inf",
+  "-inf",
+  54.435349,
+  57.520733,
+  99.873705,
+  103.871598
+ ]
+}
